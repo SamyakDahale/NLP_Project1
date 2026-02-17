@@ -1,0 +1,33 @@
+
+0. heading - heading extract from docx
+1. raw text 
+2. pre process text   1
+3. length score   2.4
+4. sentence location score   2.2
+5. Number Score calculations   2.7
+6. Cue Phrase scores  2.5
+7. Strong Words   2.6
+8. Key phrase scores   2.1
+9. TFscore    2.9
+10. Title similarity score   2.3
+11. Weak score calculations  2.8
+
+
+
+task_img  =  to extract images from docx
+task_table  =  to extract tables from docx
+
+Module C = summ.py
+
+
+remove vague sentences like ' introdcution' 
+2.10) sentence centrality feature ******
+
+2.12) from the top 40%, if any two sentences are very similar to each other = remve either of them.
+use = open-transformers library for this; and then take the 41st top sentence
+2.13)user input key phrases (only 5 key words) to calculate the title score 
+2.14 
+seprate heading from paragraphs and add those heading in seprate slide before sentence of their successive para top 40 sentence...
+s.
+
+14,12,10,11

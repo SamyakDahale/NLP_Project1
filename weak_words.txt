@@ -1,0 +1,398 @@
+basically
+actually
+generally
+normally
+usually
+typically
+commonly
+mostly
+perhaps
+maybe
+possibly
+probably
+conceivably
+presumably
+apparently
+seemingly
+arguably
+roughly
+approximately
+about
+almost
+nearly
+virtually
+somewhat
+slightly
+kind of
+sort of
+a bit
+a little
+more or less
+in essence
+in general
+in fact
+by the way
+incidentally
+to be honest
+honestly
+frankly
+literally
+essentially
+in other words
+that is
+i mean
+you know
+so to speak
+to put it simply
+to put it another way
+as a matter of fact
+in short
+after all
+anyway
+well
+so
+now
+okay
+right
+like
+you see
+look
+listen
+mind you
+indeed
+besides
+just
+only
+merely
+simply
+somehow
+barely
+hardly
+scarcely
+moderately
+reasonably
+fairly
+quite
+rather
+relatively
+i think
+i guess
+i suppose
+i believe
+i feel
+it seems
+it appears
+it looks like
+many
+several
+various
+numerous
+certain
+some
+few
+little
+plenty
+a lot
+tons
+loads
+heaps
+bunch
+bundle
+group
+set
+for example
+for instance
+such as
+like
+including
+especially
+notably
+specifically
+in particular
+as well as
+along with
+generally speaking
+broadly speaking
+overall
+in most cases
+in many cases
+on the whole
+at least
+to some extent
+to a certain degree
+for the most part
+sorta
+kinda
+stuff
+things
+something
+anything
+everything
+whatever
+whenever
+whoever
+however
+really basically
+quite basically
+almost basically
+really actually
+quite actually
+almost actually
+really generally
+quite generally
+almost generally
+really normally
+quite normally
+almost normally
+really usually
+quite usually
+almost usually
+really typically
+quite typically
+almost typically
+really commonly
+quite commonly
+almost commonly
+really mostly
+quite mostly
+almost mostly
+really perhaps
+quite perhaps
+almost perhaps
+really maybe
+quite maybe
+almost maybe
+really possibly
+quite possibly
+almost possibly
+really probably
+quite probably
+almost probably
+really conceivably
+quite conceivably
+almost conceivably
+really presumably
+quite presumably
+almost presumably
+really apparently
+quite apparently
+almost apparently
+really seemingly
+quite seemingly
+almost seemingly
+really arguably
+quite arguably
+almost arguably
+really roughly
+quite roughly
+almost roughly
+really approximately
+quite approximately
+almost approximately
+really about
+quite about
+almost about
+really almost
+quite almost
+almost almost
+really nearly
+quite nearly
+almost nearly
+really virtually
+quite virtually
+almost virtually
+really somewhat
+quite somewhat
+almost somewhat
+really slightly
+quite slightly
+almost slightly
+really incidentally
+quite incidentally
+almost incidentally
+really honestly
+quite honestly
+almost honestly
+really frankly
+quite frankly
+almost frankly
+really literally
+quite literally
+almost literally
+really essentially
+quite essentially
+almost essentially
+really anyway
+quite anyway
+almost anyway
+really well
+quite well
+almost well
+really so
+quite so
+almost so
+really now
+quite now
+almost now
+really okay
+quite okay
+almost okay
+really right
+quite right
+almost right
+really like
+quite like
+almost like
+really look
+quite look
+almost look
+really listen
+quite listen
+almost listen
+really indeed
+quite indeed
+almost indeed
+really besides
+quite besides
+almost besides
+really just
+quite just
+almost just
+really only
+quite only
+almost only
+really merely
+quite merely
+almost merely
+really simply
+quite simply
+almost simply
+really somehow
+quite somehow
+almost somehow
+really barely
+quite barely
+almost barely
+really hardly
+quite hardly
+almost hardly
+really scarcely
+quite scarcely
+almost scarcely
+really moderately
+quite moderately
+almost moderately
+really reasonably
+quite reasonably
+almost reasonably
+really fairly
+quite fairly
+almost fairly
+really quite
+quite quite
+almost quite
+really rather
+quite rather
+almost rather
+really relatively
+quite relatively
+almost relatively
+really many
+quite many
+almost many
+really several
+quite several
+almost several
+really various
+quite various
+almost various
+really numerous
+quite numerous
+almost numerous
+really certain
+quite certain
+almost certain
+really some
+quite some
+almost some
+really few
+quite few
+almost few
+really little
+quite little
+almost little
+really plenty
+quite plenty
+almost plenty
+really tons
+quite tons
+almost tons
+really loads
+quite loads
+almost loads
+really heaps
+quite heaps
+almost heaps
+really bunch
+quite bunch
+almost bunch
+really bundle
+quite bundle
+almost bundle
+really group
+quite group
+almost group
+really set
+quite set
+almost set
+really like
+quite like
+almost like
+really including
+quite including
+almost including
+really especially
+quite especially
+almost especially
+really notably
+quite notably
+almost notably
+really specifically
+quite specifically
+almost specifically
+really overall
+quite overall
+almost overall
+really sorta
+quite sorta
+almost sorta
+really kinda
+quite kinda
+almost kinda
+really stuff
+quite stuff
+almost stuff
+really things
+quite things
+almost things
+really something
+quite something
+almost something
+really anything
+quite anything
+almost anything
+really everything
+quite everything
+almost everything
+really whatever
+quite whatever
+almost whatever
+really whenever
+quite whenever
+almost whenever
+really whoever
+quite whoever
+almost whoever
+really however
+quite however
+almost however

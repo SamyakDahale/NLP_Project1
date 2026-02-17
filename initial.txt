@@ -1,0 +1,16 @@
+python -m spacy download en_core_web_sm
+
+python -m venv venv
+
+venv\Scripts\activate
+
+pip install --upgrade pip
+
+pip install -r req.txt
+
+
+
+
+sequence of running
+headings - task1 to 11 (except 2)    -   DROP and CREATE table_merged in SQL   -
+top40.py  - summ_2.py ; image and table

@@ -1,0 +1,14 @@
+myenv
+sample.docx
+
+myenv/
+__pycache__/
+*.pyc
+nltk_data/
+
+mysql
+
+ spacy 
+ pytextrank 
+ pymysql
+ spacy
